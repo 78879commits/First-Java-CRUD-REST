@@ -112,5 +112,5 @@ See the [`doc`](doc) folder:
 
 ## Pull Requests
 
-- Partner's PR merged into this repository (statistics endpoint): PS. update soon
-- My PR merged into my partner's repository: PS. update soon
+- Partner's PR merged into this repository (statistics endpoint): https://github.com/78879commits/First-Java-CRUD-REST/pull/1
+- My PR merged into my partner's repository: https://github.com/78879commits/First-Java-CRUD-REST/pull/1
