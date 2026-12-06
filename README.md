@@ -3,7 +3,7 @@
 A Spring Boot CRUD application for managing **customers**, exposed through a REST API that uses JSON.
 
 **Student ID:** 78879
-**Partner (statistics endpoint):** PS. to be updatedsoon
+**Partner (statistics endpoint):** 79835
 
 ## Technologies
 
