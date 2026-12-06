@@ -1,0 +1,52 @@
+### Open this file in IntelliJ IDEA and click the green arrow next to each request.
+
+### Application info
+GET http://localhost:8080/api/info
+
+### All customers
+GET http://localhost:8080/api/customers
+
+### One customer
+GET http://localhost:8080/api/customers/1
+
+### Filter by name
+GET http://localhost:8080/api/customers?name=John
+
+### Create a customer (201 Created)
+POST http://localhost:8080/api/customers
+Content-Type: application/json
+
+{
+  "firstName": "Maria",
+  "lastName": "Nowak",
+  "email": "maria.nowak@example.com"
+}
+
+### Update a customer (200 OK)
+PUT http://localhost:8080/api/customers/1
+Content-Type: application/json
+
+{
+  "firstName": "John",
+  "lastName": "Smith",
+  "email": "john.new@example.com"
+}
+
+### Delete a customer (204 No Content)
+DELETE http://localhost:8080/api/customers/3
+
+### Error: customer does not exist (404 Not Found)
+GET http://localhost:8080/api/customers/999
+
+### Error: invalid data (400 Bad Request)
+POST http://localhost:8080/api/customers
+Content-Type: application/json
+
+{
+  "firstName": "",
+  "lastName": "Nowak",
+  "email": "not-an-email"
+}
+
+### Statistics (added by partner through a Pull Request)
+GET http://localhost:8080/api/customers/statistics
