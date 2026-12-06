@@ -10,6 +10,8 @@ import org.springframework.web.servlet.support.ServletUriComponentsBuilder;
 
 import java.net.URI;
 import java.util.List;
+import java.util.LinkedHashMap;
+import java.util.Map;
 
 /**
  * REST endpoints for customers. All requests and responses use JSON.
@@ -63,4 +65,12 @@ public class CustomerController {
     public void delete(@PathVariable Long id) {
         service.delete(id);
     }
+    // GET /api/customers/statistics
+@GetMapping("/statistics")
+public Map<String, Object> statistics() {
+    Map<String, Object> stats = new LinkedHashMap<>();
+    stats.put("totalCustomers", service.count());
+    stats.put("contributorStudentId", "79835");
+    return stats;
+}
 }
